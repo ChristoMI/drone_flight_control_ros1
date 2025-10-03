@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/install
+
+Name: dcc_main
+Description: Description of dcc_main
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -ldcc_main
+Requires: common_msgs roscpp std_msgs message_runtime visualization_msgs

@@ -1,0 +1,30 @@
+/home/jake/fancy_gest
+├── devel
+├── build
+└── src
+    ├── dcc_main
+    │   ├── drone_copy_cat.launch
+    │   ├── include
+    │   │   ├── gui_subscriber.h
+    │   │   ├── main.h
+    │   ├── msg
+    │   │   └── dcc_gui_info.msg
+    │   ├── package.xml
+    │   └── src
+    │       ├── gui_subscriber.cpp
+    │       └── main.cpp
+    ├── drone_copy_cat
+    │   ├── include
+    │   │   ├── clicklabel.h
+    │   │   └── drone_copy_cat.h
+    │   ├── resource
+    │   │   └── drone_copy_cat.ui
+    │   ├── scripts
+    │   │   └── drone_copy_cat.py
+    │   └── src
+    │       ├── clicklabel.cpp
+    │       └── drone_copy_cat.cpp
+    └── lqr_control
+	
+
+

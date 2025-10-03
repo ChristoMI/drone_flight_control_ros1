@@ -1,0 +1,2 @@
+set(vicon_bridge_MESSAGE_FILES "/home/robot/DCC_Done/fancy_gest/src/vicon_bridge-master/msg/Marker.msg;/home/robot/DCC_Done/fancy_gest/src/vicon_bridge-master/msg/Markers.msg;/home/robot/DCC_Done/fancy_gest/src/vicon_bridge-master/msg/TfDistortInfo.msg")
+set(vicon_bridge_SERVICE_FILES "/home/robot/DCC_Done/fancy_gest/src/vicon_bridge-master/srv/viconCalibrateSegment.srv;/home/robot/DCC_Done/fancy_gest/src/vicon_bridge-master/srv/viconGrabPose.srv")

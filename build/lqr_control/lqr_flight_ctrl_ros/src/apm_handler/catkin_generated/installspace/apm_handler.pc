@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/install
+
+Name: apm_handler
+Description: Description of apm_handler
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

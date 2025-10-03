@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/install
+
+Name: drone_copy_cat
+Description: Description of drone_copy_cat
+Version: 1.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -ldrone_copy_cat
+Requires: roscpp rqt_gui rqt_gui_cpp std_msgs common_msgs message_runtime visualization_msgs

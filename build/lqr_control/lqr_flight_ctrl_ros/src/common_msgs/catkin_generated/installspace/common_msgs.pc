@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/install
+
+Name: common_msgs
+Description: Description of common_msgs
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 

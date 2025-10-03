@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/install
+
+Name: asctec_handler
+Description: Description of asctec_handler
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lnimbus_serial
+Requires: roscpp std_msgs

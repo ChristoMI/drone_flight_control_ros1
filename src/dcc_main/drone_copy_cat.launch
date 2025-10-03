@@ -1,0 +1,20 @@
+<launch>
+  <!-- Runtime arguments -->
+  <arg name="bag_dir" default="/home/robot/DCC_Done/fancy_gest/mybags" />
+
+  <!-- Record all data -->
+  <node pkg="rosbag" name="record" type="record" args="-a -o $(arg bag_dir)/" />
+
+  s<node name="drone_copy_cat" pkg="drone_copy_cat" type="drone_copy_cat.py" output="screen"/>
+
+<!-- include ajay's controller.launch with necessary arguments -->
+	<include file="/home/robot/DCC_Done/fancy_gest/src/lqr_control/lqr_flight_ctrl_ros/src/controller.launch">
+		<arg name="vicon_object" value="/vicon/JEFF2/JEFF2"/>
+		<arg name="total_mass" default="1"/>
+		<arg name="start_rosbag" value="true" />
+	</include>
+
+	<!-- The trajectory node that I want to use -->
+<node name="dcc_main" pkg="dcc_main" type="dcc_main_node" output="screen"/>
+
+</launch>

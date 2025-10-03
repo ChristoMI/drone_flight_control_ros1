@@ -1,0 +1,9 @@
+-I/home/robot/DCC_Done/fancy_gest/src/drone_copy_cat
+-I/home/robot/DCC_Done/fancy_gest/build/drone_copy_cat
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_PACKAGE_NAME="drone_copy_cat"
+-DROSCONSOLE_BACKEND_LOG4CXX
+-o
+/home/robot/DCC_Done/fancy_gest/build/drone_copy_cat/include/moc_clicklabel.cpp
+/home/robot/DCC_Done/fancy_gest/src/drone_copy_cat/include/clicklabel.h

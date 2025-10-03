@@ -1,0 +1,7 @@
+string button
+string GestureFileName
+string VisualizerFileName
+string ParticipantNumber
+string FileNamePlayback
+string FileNameVisualizerPlayback
+string FileNameGesturePlayback

@@ -1,0 +1,12 @@
+<library path="lib/libdrone_copy_cat">
+  <class name="drone_copy_cat/DroneCopyCat" type="drone_copy_cat::DroneCopyCat" base_class_type="rqt_gui_cpp::Plugin">
+    <description>
+      Drone Copy Cat
+    </description>
+    <qtgui>
+      <label>Drone Copy Cat</label>
+      <icon type="theme">system-help</icon>
+      <statustip>Drone Copy Cat</statustip>
+    </qtgui>
+  </class>
+</library>

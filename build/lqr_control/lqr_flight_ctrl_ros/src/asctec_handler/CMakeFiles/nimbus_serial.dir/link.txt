@@ -1,0 +1,2 @@
+/usr/bin/ar qc /home/robot/DCC_Done/fancy_gest/devel/lib/libnimbus_serial.a  CMakeFiles/nimbus_serial.dir/src/lib_nimbus_serial.cpp.o
+/usr/bin/ranlib /home/robot/DCC_Done/fancy_gest/devel/lib/libnimbus_serial.a

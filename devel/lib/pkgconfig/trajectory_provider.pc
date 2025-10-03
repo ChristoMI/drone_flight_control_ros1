@@ -1,0 +1,8 @@
+prefix=/home/robot/DCC_Done/fancy_gest/devel
+
+Name: trajectory_provider
+Description: Description of trajectory_provider
+Version: 0.0.0
+Cflags: -I/home/robot/DCC_Done/fancy_gest/src/lqr_control/lqr_flight_ctrl_ros/src/trajectory_provider/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs message_generation message_runtime roscpp std_msgs
